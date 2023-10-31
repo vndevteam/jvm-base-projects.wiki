@@ -6,5 +6,6 @@ Welcome to the jvm-base-projects wiki!
 
 ## Integration
 - Renovate
+- Github Action for CI
 
 ## Useful Links
