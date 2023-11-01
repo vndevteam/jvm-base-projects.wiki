@@ -2,7 +2,7 @@
 
 ## Features
 - I18n & L10n
-  + Configure the default locale
+  + Configure the default locale and show messages by the locale
   + Change the locale by the request header (Accept-Language)
 - Exception Handling
 - Logging:
