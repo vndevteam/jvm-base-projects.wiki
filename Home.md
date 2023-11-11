@@ -7,5 +7,5 @@ Welcome to the jvm-base-projects wiki!
 ## Integration
 - Renovate
 - Github Action for CI
-
+- [Pretty-prints (formats) Kotlin code](https://github.com/vndevteam/jvm-base-projects/blob/main/CONTRIBUTING.md#code-style)
 ## Useful Links
