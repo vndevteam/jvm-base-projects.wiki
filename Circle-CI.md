@@ -3,7 +3,7 @@
 * Module: kotlin-web-spring-boot-3
 * JDK: 17.0.9
 
-config.yml:
+**.circleci/config.yml:**
 ```yml
 version: 2.1
 orbs:
