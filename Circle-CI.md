@@ -136,3 +136,4 @@ workflows:
 ## Common References
 
 * [CircleCI Documentation](https://circleci.com/docs/)
+* [CircleCI orb for directory-targeted dynamically continued pipelines](https://github.com/emmeowzing/dynamic-continuation-orb)
