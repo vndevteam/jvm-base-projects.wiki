@@ -32,4 +32,10 @@ workflows:
 
 ## Configure for a Monorepo (a single repository for multiple modules)
 
-## References
+### Refer to:
+* [Dynamic Configuration](https://circleci.com/docs/dynamic-config/)
+* [Using dynamic configuration](https://circleci.com/docs/using-dynamic-configuration/#a-basic-example)
+
+## Common References
+
+* [CircleCI Documentation](https://circleci.com/docs/)
