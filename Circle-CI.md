@@ -1,5 +1,3 @@
-# Circle CI
-
 ## Configurate for the single module
 
 * Module: kotlin-web-spring-boot-3
