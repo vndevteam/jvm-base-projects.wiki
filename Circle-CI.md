@@ -1,4 +1,4 @@
-## Configurate for the single module
+## Configure for the single module
 
 * Module: kotlin-web-spring-boot-3
 * JDK: 17.0.9
@@ -29,5 +29,7 @@ workflows:
             name: "custom-executor"
             tag: "17.0.9"
 ```
+
+## Configure for a Monorepo (a single repository for multiple modules)
 
 ## References
