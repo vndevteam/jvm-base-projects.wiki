@@ -35,6 +35,7 @@ workflows:
 ### Refer to:
 * [Dynamic Configuration](https://circleci.com/docs/dynamic-config/)
 * [Using dynamic configuration](https://circleci.com/docs/using-dynamic-configuration/#a-basic-example)
+* [Mastering MonoRepos with CircleCI’s new Dynamic Config](https://medium.com/nerd-for-tech/mastering-monorepos-with-circlecis-new-dynamic-config-2e187fe7934c)
 
 ## Common References
 
